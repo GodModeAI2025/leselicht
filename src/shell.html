@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '__HASH__'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="Lokaler Teleprompter für deinen Aufnahmerechner. Texte vorbereiten, Lesetempo einstellen und im schwebenden Fenster oder im Vollbild lesen. Ohne Kamera und ohne Konto.">
+  <link rel="icon" type="image/svg+xml" href="__LOGO__">
+  <title>Leselicht · Teleprompter</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <div id="app"><div id="loading" role="status">Leselicht wird geöffnet …</div></div>
+  <noscript><style>#app{display:none}</style><main class="boot">Aktiviere JavaScript in deinem Browser, um den Teleprompter zu verwenden.</main></noscript>
+  <input id="input-file" type="file" accept=".txt,.md,.markdown,.docx,.json" multiple hidden>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <div id="toast" role="status" aria-atomic="true" hidden></div>
+  <div id="ann" class="sr" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="drop" hidden><div>Zum Öffnen hier ablegen<small>TXT, Markdown, DOCX oder Leselicht-Sicherung</small></div></div>
+  <template id="licences">__LEGAL__</template>
+  <script>__SCRIPT__</script>
+</body>
+</html>

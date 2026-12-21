@@ -1,0 +1,677 @@
+{
+  "version": 1,
+  "sha256": "1752ec9ebf14a2f5e6d806d5a01a4f0ff3d3d587db18fc53f9611f217134d782",
+  "bytes": 183297,
+  "totals": {
+    "profiles": 78,
+    "checks": 1375,
+    "layout": 357,
+    "areas": 90,
+    "targets": 1176,
+    "edges": 84,
+    "contrasts": 456,
+    "axe": 22,
+    "externalRequests": 0,
+    "videoRequests": 0
+  },
+  "engines": {
+    "chromium": {
+      "version": "159.0.8154.113",
+      "checks": 505,
+      "profiles": [
+        {
+          "id": "chromium-dismissDraft-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "7e7e92bb914aaa3b93b040f55419bef3cc42240106ef723959a883b59814b26e"
+        },
+        {
+          "id": "chromium-offline-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "f33e07e45af96d56685b3a0cb0e205fc38a738084105aa4257cc603e28b1e487"
+        },
+        {
+          "id": "chromium-rehearse-file",
+          "checks": 13,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "0f327407cd5e5aada2e6d49a09f5d2bca68e101880ffda5469149dc4a050f535"
+        },
+        {
+          "id": "chromium-clearance-file",
+          "checks": 8,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "484770f24d153c0201b0156b171a45dfb910c56c5c2e230f6bb9bf33b7e2e2cb"
+        },
+        {
+          "id": "chromium-firstWrite-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "d0b32f14e12d5040f1b700e7a2f61f4fc49c12cf4d0b286e709b4e40f6362212"
+        },
+        {
+          "id": "chromium-readRetry-file",
+          "checks": 7,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "8470c3d102ef516487bc2ba736654b36d4756b15fe5590b43c62588b074a9f12"
+        },
+        {
+          "id": "chromium-tapTargets-file",
+          "checks": 4,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "54d2a69aaaf3b9c61145992350e90ea86a683634ca0d73944da29b41d23dde1c"
+        },
+        {
+          "id": "chromium-fullStore-file",
+          "checks": 10,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "be6f34df904eee1e9ac4778c9b9a5964afdf845b57a6905722b8acb5e97152bf"
+        },
+        {
+          "id": "chromium-many-file",
+          "checks": 15,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "331846e3dc551f462b8be1729950470d615989279140d6a233b8e844e628119e"
+        },
+        {
+          "id": "chromium-longText-file",
+          "checks": 17,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "ce8cd448719700830112fa608dba2a5ca05987d86f41bd3f7948b0511e0fcd51"
+        },
+        {
+          "id": "chromium-bounds-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "7fb79fdc747c327a25d2405c6f1be033a3c058729af9d3dc3e6763fa4816915a"
+        },
+        {
+          "id": "chromium-axe-file",
+          "checks": 4,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "0216dd604b29eedaf67a85e284aeb04ee6e06b1ee141abf5e6b9fa0964c0980e"
+        },
+        {
+          "id": "chromium-layout-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b85466c32ecdbc42a635778a9cd8133213c2dbe3804ff57604a11975d55ca900"
+        },
+        {
+          "id": "chromium-colors-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "3b76e1da43f6d7289d8badfb337815d3f630cff8c995d1a71aa2750ce76e3b20"
+        },
+        {
+          "id": "chromium-touch320-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "a70f5f7f5ceb0976daf99442c99460ccf3f43f261faffc5cd9db86643b8666e9"
+        },
+        {
+          "id": "chromium-touch390-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "2dcc0fb2375b9fe9617adc5cb70df14a5ee089e046c62a24e83d444a780cb5ef"
+        },
+        {
+          "id": "chromium-windowPair-file",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "725846c705abdaf96030ce520fb03824b098a1c1cd14c61a3e5ee4e1fc7c238c"
+        },
+        {
+          "id": "chromium-windowPair-http",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "4926903f885218cb0b61f22d6d455e982c24ad7e23d07dc08f23708d22828a23"
+        },
+        {
+          "id": "chromium-deny-file",
+          "checks": 9,
+          "devices": 1,
+          "passed": true,
+          "logSha256": "71ea9d4dc6ced1fd8c19b55984caaaa974a8a252a39cdfc6280cf58f86058d2a"
+        },
+        {
+          "id": "chromium-meter-file",
+          "checks": 10,
+          "devices": 2,
+          "passed": true,
+          "logSha256": "7a82a89711dfe44af54d0c5f5ba78d36bae6e2b7d9a8c650f7fba8aa26fbb02b"
+        },
+        {
+          "id": "chromium-meter-http",
+          "checks": 10,
+          "devices": 2,
+          "passed": true,
+          "logSha256": "f70cee0ce396c1724b4cb293039c6de179ee1de638b226a065037230bfba2b86"
+        },
+        {
+          "id": "chromium-play-file",
+          "checks": 59,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "edcc7d1d5725d27a017e93cb59efaf699928957d732aa25dce42c5e325c3f0a5"
+        },
+        {
+          "id": "chromium-timed-file",
+          "checks": 9,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "c14d5250336257364ae00e1163fd703bab4573df2a1671003a4cc234adabfae9"
+        },
+        {
+          "id": "chromium-library-file",
+          "checks": 54,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "d930fbee2c3a5a1cfe4fb99d6afc13ad732bbd7b6dcfaad19f1250547435867d"
+        },
+        {
+          "id": "chromium-files-file",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "33f783979a6d1aee0a131fb1044d73b7d8d7f9b5f6283728a3fa9f2d6a98193b"
+        },
+        {
+          "id": "chromium-tabs-http",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b058a7fcc2ce7ba1f91970aaef391699a85f48380a8784414ad33eb4eb845478"
+        },
+        {
+          "id": "chromium-tabs-file",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "6857dcda818aa6522b4574a357e877b67045e58f6a5c4972b662a363a6536d3b"
+        },
+        {
+          "id": "chromium-isolated-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b826c688320863d074b5a4dfb57df9b6a98cc3055ac604d5f13fd8c8cc7fdd54"
+        },
+        {
+          "id": "chromium-lostTab-http",
+          "checks": 8,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "52947103522251e8232052b16d7658d4ef76e8cfdfb4ddd6795393b096a4a7d8"
+        },
+        {
+          "id": "chromium-lostTab-file",
+          "checks": 8,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "411e696e1b2ff2ff786a1457da7e0ae7990f695a64883d2e167cc1d44cc935d8"
+        }
+      ],
+      "navigatorOffline": true,
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": 0,
+        "manual": [
+          "color-contrast"
+        ]
+      },
+      "minContrast": 4.54,
+      "windows": {
+        "file": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": true,
+            "sizes": 5
+          }
+        ],
+        "http": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": true,
+            "sizes": 5
+          }
+        ]
+      },
+      "fullscreen": "nativ"
+    },
+    "webkit": {
+      "version": "27.2",
+      "checks": 419,
+      "profiles": [
+        {
+          "id": "webkit-dismissDraft-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "46a95d61e90fd8fae80f76486bcca408174aa02e46b8aa7ce6ab7164c332958a"
+        },
+        {
+          "id": "webkit-offline-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "ddf37c6b4349f0fe50b24404dabf9001c22f89cc69097e2729295f0b3f1912dc"
+        },
+        {
+          "id": "webkit-rehearse-file",
+          "checks": 13,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "7606eaef3a126328319d230ca072498ace89749dd09ff5305e5f688e03ae8d88"
+        },
+        {
+          "id": "webkit-clearance-file",
+          "checks": 8,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "83d6354c6d8c11d1ce5599625c19b44c2e7bacc3793a8580bad3e18c428c638d"
+        },
+        {
+          "id": "webkit-firstWrite-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "4357d5b1390ffd5e12fbdf1afdb9da6bc31886e33e63292b0b0e3d46dffa0c6c"
+        },
+        {
+          "id": "webkit-readRetry-file",
+          "checks": 7,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "5ce893fb1af5c7442f9f90abdc08194ecd4830ad04a2de8d5201beb3af334ddb"
+        },
+        {
+          "id": "webkit-tapTargets-file",
+          "checks": 4,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "4a57bc652bb1f75ce98e1f5b0fc11a1fe09ff728c3a6edfd6cc2d1ff18719a55"
+        },
+        {
+          "id": "webkit-fullStore-file",
+          "checks": 10,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "6ffa92fcda96e4444053b227b3cee2bf75bf11842a3b93eb84448448fdc6263b"
+        },
+        {
+          "id": "webkit-many-file",
+          "checks": 15,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b636f04a65efe2db05ff95d24f08351ef06c67b7b336f58bd7b33e1eeec60199"
+        },
+        {
+          "id": "webkit-longText-file",
+          "checks": 17,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "6df30d95fee59837bb5593e080caa687dea757c856a158778962cfb643159193"
+        },
+        {
+          "id": "webkit-layout-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "c60258b6eae414681b5dbbe85a404ec897caf13db409bc2b46bc807b07645a23"
+        },
+        {
+          "id": "webkit-colors-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "ad522cd55b92716ecd85e78d7cac8a391641fccdbd3c85b4f35d2dcf2102a29f"
+        },
+        {
+          "id": "webkit-touch320-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b8c9824dbf70a7edf41ea383413a1b542c45729e52feb0a75932cb814a32ec5b"
+        },
+        {
+          "id": "webkit-touch390-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "bea81ae95819ee4b0157ec78de82cfd6c6ab0d8322d175d2f2edd16db4f87075"
+        },
+        {
+          "id": "webkit-windowPair-file",
+          "checks": 20,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "e295b31f9374f6fd80672ed6c12cc54847623228629d2bc8cbd75ba47f904a2f"
+        },
+        {
+          "id": "webkit-windowPair-http",
+          "checks": 20,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "f8e27203b5a014bd2b4cacb5cbf12b84291cd30f48c9af6a012bb6387b7b3a68"
+        },
+        {
+          "id": "webkit-deny-file",
+          "checks": 9,
+          "devices": 1,
+          "passed": true,
+          "logSha256": "284beba9d9b90948293edd194509bc5038d890e2a3f2feb1c42f9c9c3a5d7404"
+        },
+        {
+          "id": "webkit-play-file",
+          "checks": 59,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "732797d3aee8a476f85d39e04c989dbe9fa6d525444e5a2650f09447772228ff"
+        },
+        {
+          "id": "webkit-timed-file",
+          "checks": 9,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "913230dd181f3fc76e531dfe6149420fbd203991570bef35a3c5111649fde3d4"
+        },
+        {
+          "id": "webkit-library-file",
+          "checks": 54,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "0b44b2b49e5f4466101d9c98d03290d49af76cc3751d3c923b1ebe6533c7b8ff"
+        },
+        {
+          "id": "webkit-files-file",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "da250376d28424c160db92dcf1557f7a540c95c144760ac0740fb6031f0386a1"
+        },
+        {
+          "id": "webkit-tabs-http",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "fd250a7ab08d69ae0758a25ac74440b4a0878e1a5802e25a832832782bd757b7"
+        },
+        {
+          "id": "webkit-tabs-file",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "0976e00844e6ed64c8663b6ccdd32c756b29e7ec878473d7250be47d2eabfb59"
+        },
+        {
+          "id": "webkit-isolated-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "fd6d43617d0f3212a5595d15d02c94d356b2b72f247d79d34f6c4797d17f76f3"
+        }
+      ],
+      "navigatorOffline": true,
+      "minContrast": 4.54,
+      "windows": {
+        "file": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": false,
+            "sizes": 0
+          }
+        ],
+        "http": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": false,
+            "sizes": 0
+          }
+        ]
+      },
+      "fullscreen": "nativ"
+    },
+    "firefox": {
+      "version": "162.0.1",
+      "checks": 451,
+      "profiles": [
+        {
+          "id": "firefox-dismissDraft-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "239bc1bf265263bddce42aa5e96af1a78f06a6dffd40fb7db40188e9d899d0d3"
+        },
+        {
+          "id": "firefox-offline-file",
+          "checks": 12,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b21c122dd6a26d9c4964e99e9a6983e7cbd36b8111d29173911f269ac76d4ff3"
+        },
+        {
+          "id": "firefox-rehearse-file",
+          "checks": 13,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "01625d5b9bfa95168b8435c78ff5d896eee4f26f507496998c658a1bd07172da"
+        },
+        {
+          "id": "firefox-clearance-file",
+          "checks": 8,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "51c2da0a10df92d740d94a24e0c2c241a103a6c93b5a68a79e9ba30346daf0d4"
+        },
+        {
+          "id": "firefox-firstWrite-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "dedeb3143aa639cefa3439d8af058a99879467af3b07cf81a1511be8af74da4b"
+        },
+        {
+          "id": "firefox-readRetry-file",
+          "checks": 7,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "5644ac765457aeb69faabba6513ddaa7da6e54d42d59f1a2833b110d94508ff9"
+        },
+        {
+          "id": "firefox-tapTargets-file",
+          "checks": 4,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "25d97d98d5ac0f051b08c55cd816c06dda78bca701281a41f26551ed64f956b8"
+        },
+        {
+          "id": "firefox-fullStore-file",
+          "checks": 10,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "e34a4faaabe33912981527e68108085b1b71278d2f8598c5260cee58893070f3"
+        },
+        {
+          "id": "firefox-many-file",
+          "checks": 15,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "448eee8a05fac143f285a7ba68ea2b0c91c83ec69a5021dc3e3b535cb3857aee"
+        },
+        {
+          "id": "firefox-longText-file",
+          "checks": 17,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "fd4115c84d6bdb6746bad3a8b6778a8f28339555e2055f2dbe3f55dd305408ba"
+        },
+        {
+          "id": "firefox-layout-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "27266f4a1878aa9dc9d9e7942a13fed408f9a7386c502fa42038f7134de0c508"
+        },
+        {
+          "id": "firefox-colors-file",
+          "checks": 5,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "2cd72746948759e9bedd60819665651ab3c90ee4439a235b1bba12afc94daee0"
+        },
+        {
+          "id": "firefox-touch320-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "4be3e7dec90c0a4e1681c432f58c359f3b0d767a161c68c880c7ad83f7ff7289"
+        },
+        {
+          "id": "firefox-touch390-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "2d6fbe49eef34818027387e4597510c23d9422621615b8d2a372f91497864799"
+        },
+        {
+          "id": "firefox-windowPair-file",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "936014a96ae173c66eeb8591be860a761ea51bf4759d29ff0f59d126d9644f47"
+        },
+        {
+          "id": "firefox-windowPair-http",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "930fcb828d3c64acd103087e18b4e9e28afa3cafa3b65d138e24df11c4adac6a"
+        },
+        {
+          "id": "firefox-deny-file",
+          "checks": 9,
+          "devices": 1,
+          "passed": true,
+          "logSha256": "b81f43eef3566975c128ccfbb8cfe5362c6ff5cb0ec084191cd61bbbc36d605b"
+        },
+        {
+          "id": "firefox-play-file",
+          "checks": 59,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "f0a1f32c618fb3909d8f42f53a99be824c78561ac910d3ab20150510bfcfa661"
+        },
+        {
+          "id": "firefox-timed-file",
+          "checks": 9,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "7d790d33d3415b85d2bf2c5ce2910a9df040f0899452be7faaba2dfd6f4c7faa"
+        },
+        {
+          "id": "firefox-library-file",
+          "checks": 54,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "b107562a3f323aec56f18fcb3c23101774b9d53bfa694f7d9c0dc5a23c0e4c1c"
+        },
+        {
+          "id": "firefox-files-file",
+          "checks": 36,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "50a3e965c2dbd033824844c18147d11d3b072f263e00e08880b13766423e1e84"
+        },
+        {
+          "id": "firefox-tabs-http",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "3a5591191c32f42f4e9ac026a6981bfc6eb151fc90b81080519834696b50cdff"
+        },
+        {
+          "id": "firefox-tabs-file",
+          "checks": 30,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "32fbdf9f543da68fbbac16477bd0c78f532eee39e1da7d15b6b803ee182ca9e9"
+        },
+        {
+          "id": "firefox-isolated-file",
+          "checks": 11,
+          "devices": 0,
+          "passed": true,
+          "logSha256": "db53bd53060064d08442509c84c611d348489d3831726acbbf51c75ead1b46de"
+        }
+      ],
+      "navigatorOffline": true,
+      "minContrast": 4.54,
+      "windows": {
+        "file": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": true,
+            "sizes": 5
+          }
+        ],
+        "http": [
+          {
+            "type": "open-window",
+            "supported": true,
+            "sizes": 5
+          },
+          {
+            "type": "float",
+            "supported": true,
+            "sizes": 5
+          }
+        ]
+      },
+      "fullscreen": "nativ"
+    }
+  }
+}
