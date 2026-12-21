@@ -1,0 +1,14 @@
+plus panel-left panel-left-open x check circle-check chevron-down chevron-right
+play pause rotate-ccw skip-back skip-forward
+timer clock-3 bookmark-check flag
+maximize minimize shrink picture-in-picture-2 monitor-play app-window external-link focus
+file-text files file-down folder-open download upload import notebook-pen pencil copy history archive trash-2 undo-2
+ellipsis search star mic mic-off
+flip-vertical-2 bold contrast
+sliders-horizontal keyboard circle-help circle-alert info shield-check hard-drive
+book-open bookmark-plus arrow-up-from-line
+circle-pause message-square-text
+speech monitor-check pen-line save
+minus
+redo-2
+chevron-left
